@@ -1,0 +1,6 @@
+{
+  "name": "ADS-MAGIC",
+  "description": "استوديو إعلاني بالذكاء الاصطناعي لتحويل المنتجات إلى حملات إعلانية متكاملة، نصوص، خطافات، وتصاميم",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
